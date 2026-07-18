@@ -1,0 +1,6 @@
+{
+  "name": "@DeeliciasdaClara-Delivery",
+  "description": "Aplicativo nativo para controle e cadastro de entregas com mapa de localização e banco de dados Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
